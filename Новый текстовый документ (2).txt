@@ -1,0 +1,1147 @@
+
+
+Новый чат
+Таблица лидеров
+API
+НОВЫЙ
+
+Входящие
+Поиск
+
+Подробнее
+Сегодня
+Как отправить код
+
+Оптимизированный полет в горы с помощью Three.js
+
+``` import { $ } from '../core/utils'; import { on } from '../core/store'; import { logToTerminal } …
+
+Кинематографическая 3D-посадка «Аурелии-IV»
+
+Роскошная космическая посадка Этериса
+
+App.tsx, Hud.tsx, SceneCanvas.tsx, ui.tsx, index.css, main.tsx, ocean.ts, shaders.ts, stage.ts, stor…
+
+Создан супер масштабный и мега супер красивый, флагманский одностраничный сайт (SPA) с эталонной, пр.
+
+Интерактивная киберпанк-сцена на Three.js
+
+Вчера
+https://kirusqq.ru/sushi/ Взлом через f12
+
+Интерактивный 3D-скелет из стекла
+
+распакуй исправить октрой его
+
+Целевая страница Monolith Audio
+
+surikqq101001 вот репозиторий на гитхабе найди его и работает только через него
+
+сделай мне эту лабу мастер лаба продожение предедустий ты должен сделать 4 разных файла где в каждом…
+
+Более старый
+мага суши основа
+
+Мегасуши
+
+как искать людей которым нужны мои услуги я сайты пишу и не могу найти клиентов
+
+РОЛЬ Ты — арт-директор и фронтенд-дизайнер с насмотренностью уровня Awwwards Сайт дня. Твоя…
+
+[claude.ai](http://claude.ai) Фишенговый сайт?
+
+Выступи в роли Senior Frontend-разработчика. Напиши полноценный, рабочий одностраничный сайт (всё в …
+
+
+
+igor228ppp@gmail.com
+Условия использования
+Политика конфиденциальности
+Файлы cookie
+
+Optimized Three.js mountain flight
+claude-sonnet-5-5-high
+Генерация...
+сделай чтобы я был самолетом с очень продуманой физикой и сложностью всего и разными самолетами 25 штук с самых первых до самых новых
+
+
+
+Макс
+I'll start by looking at the project and checking which tools are available in the sandbox.
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+список
+Список
+/
+
+Ранcat package.json; echo ---; cat vite.config.ts; ec…
+
+cat package.json; echo ---; cat vite.config.ts; echo ---; cat index.html; echo ---; cat src/App.tsx | head -30; ls src; echo ---; which chromium chromium-browser google-chrome firefox 2>&1 | head; ls ~/.cache/ms-playwright 2>&1 | head; node -v
+{
+  "name": "react-vite-tailwind",
+  "private": true,
+  "версия": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "зависимости": {
+    "clsx": "2.1.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
+---
+импортировать путь из "пути";
+import { fileURLToPath } from "url";
+import tailwindcss from "@tailwindcss/vite";
+import react from "@vitejs/plugin-react";
+import { defineConfig } from "vite";
+import { viteSingleFile } from "vite-plugin-singlefile";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// https://vite.dev/config/
+export default defineConfig({
+  плагины: [react(), tailwindcss(), viteSingleFile()],
+  resolve: {
+    псевдоним: {
+      "@": path.resolve(__dirname, "src"),
+    },
+  },
+});
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Приложение Arena для веб-разработки</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+---
+export default function App() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 via-white to-zinc-100 p-8">
+      <div className="space-y-6 text-center">
+        <div className="inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 to-indigo-600 shadow-lg shadow-indigo-200">
+          <svg
+            className="h-8 w-8 text-white"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth={2}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="M10 4v4" />
+            <path d="M2 8h20" />
+            <path d="M6 4v4" />
+          </svg>
+        </div>
+        <div className="space-y-2">
+          <h1 className="text-3xl font-semibold tracking-tight text-slate-900">Готово к сборке</h1>
+          <p className="text-slate-500">Начинается запрос на сборку вашего приложения.</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+App.tsx
+index.css
+main.tsx
+утилиты
+---
+ls: не удается получить доступ к '/home/user/.cache/ms-playwright': Нет такого файла или каталога
+v20.20.2
+The build uses a single-file plugin, so the terrain worker has to be inlined. I'll install Three.js, then check whether a headless browser is available so I can look at the rendering.
+
+
+Ранnpm install three@0.170.0 2>&1 | tail -3; npm inst…
+
+
+Ранmkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/de…
+
+
+Созданоsrc/game/terrainFn.ts
+
+
+Ранmkdir -p /tmp/prev && cat > /tmp/prev/preview.ts <…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+out.png
+
+Ранmkdir -p .preview && /tmp/prev/run.sh 16000 0 0 .p…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+out.png
+
+Отредактированоsrc/game/terrainFn.ts
+
++ 14
+- 6
+
+Ран/tmp/prev/run.sh 16000 0 0 .preview/out.png && /tm…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+out.png
+The shapes look much more natural now. I'll widen the mountain mask so there's more alpine terrain to fly over, then move on to the engine.
+
+
+Отредактированоsrc/game/terrainFn.ts
+
++ 1
+- 1
+The terrain shape works. Next is the chunk generator, which runs in a worker. It bakes soft sun shadows and ambient occlusion, and it stores compact vertex data: height, normal and shade.
+
+
+Созданоsrc/game/terrainGen.ts
+
+
+Созданоsrc/game/terrainWorker.ts
+
+
+Созданоsrc/game/noiseTexture.ts
+
+
+Созданоsrc/game/shaders.ts
+
+Now the terrain streaming manager. It's a quadtree LOD with worker-generated chunks, parent-to-child refinement without holes, hysteresis, frustum culling and a cache that disposes old chunks.
+
+
+Созданоsrc/game/terrain.ts
+
+Next: flight controls (arcade glider with auto terrain avoidance), procedural wind audio, and the engine that ties it together with time-of-day presets and adaptive resolution.
+
+
+Созданоsrc/vite-env.d.ts
+
+
+Созданоsrc/game/flight.ts
+
+
+Созданоsrc/game/audio.ts
+
+
+Созданоsrc/game/engine.ts
+
+Now the React UI: a start screen with a loading bar, a flight HUD with altitude, speed and compass, a controls panel, and a fade overlay for time-of-day changes.
+
+
+Созданоsrc/App.tsx
+
+
+Ранsed -i 's#<title>.*</title>#<title>Над облаками — …
+
+It builds. Now I'll load it in headless Chromium (software GL) to catch shader and console errors and to look at the actual render.
+
+
+Ранcd /tmp/pw && cat > shot.mjs <<'EOF' import { chro…
+
+
+Ранcd /home/user/sandbox 2>/dev/null && pwd && ls dis…
+
+
+Отредактированоsrc/game/flight.ts
+
++ 11
+- 3
+
+Ранcd /tmp/pw && python3 - <<'EOF' s = open('shot.mjs…
+
+Chromium is missing shared libraries (libnspr4). I'll check whether I can install them without root.
+
+
+Ранid; sudo -n true 2>&1 | head -1; ldd /home/user/.c…
+
+
+Ранsudo -n true && echo SUDO_OK; (sudo -n apt-get ins…
+
+
+Ран(sudo -n apt-get update 2>&1 | tail -2); (sudo -n …
+
+
+Запуск(sudo -n apt-get install -y libnspr4 libnss3 libat…не удалось
+Libraries are installed. Taking the first screenshot now.
+
+
+Ранcd /tmp/pw && timeout 290 node shot.mjs /home/user…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+a-0.png
+
+Ранnproc; free -m | head -2
+
+
+Ранcat > /tmp/prev/bench.ts <<'EOF' import { generate…
+
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+a-0.png
+Читать
+a-1.png
+
+Ранcd /home/user/sandbox && /tmp/prev/run.sh 4000 -20…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+w.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+out.png
+The terrain now looks like real alpine massifs with sharp peaks, snowfields, valleys and lakes, and no height discontinuities. Rebuilding and checking several views in the actual renderer.
+
+
+Ранcd /home/user/sandbox && npm run build 2>&1 | grep…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+b-0.png
+Читать
+b-1.png
+Читать
+b-2.png
+Читать
+b-title.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+c-0.png
+Читать
+c-1.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+d-0.png
+Читать
+d-1.png
+Читать
+d-2.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+e-0.png
+Читать
+e-1.png
+Читать
+e-2.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+Now a real keyboard flight test: boost for about 40 s while turning, which covers streaming and disposing chunks and checks that nothing goes to NaN or leaks. Then a screenshot at the end.
+
+
+Ранcd /tmp/pw && cat > fly.mjs <<'EOF' import { chrom…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читать
+Читать
+fly.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Ранcd /tmp/pw && sed -i 's#console.log("start", start…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+f-0.png
+Читать
+f-1.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+g-0.png
+Читать
+g-1.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+h-0.png
+Читать
+h-1.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+dbg-0.png
+Читать
+dbg-1.png
+Читать
+dbg-2.png
+Читать
+dbg-3.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' import …
+
+
+Ранcd /tmp/pw && sed -i 's#window.__engine.uniforms.u…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+i-0.png
+Читать
+i-1.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+
+Изучение
+Исследовано
+,
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+читает
+Читать
+j-title.png
+Читать
+j-0.png
+
+Ранcd /home/user/sandbox && python3 - <<'EOF' p='src/…
+
+Ландшафт готов: вы летите над горами с озёрами и снежными вершинами, управляя с клавиатуры. npm run build проходит без ошибок и собирает один dist/index.html. Я проверил его в headless-Chromium: шейдеры компилируются, ошибок в консоли нет, а 45 секунд полёта на ускорении (с поворотами и набором высоты) прошли без сбоев. На реальной видеокарте скорость не мерил: в песочнице только программная отрисовка, и она давала 12–60 FPS. Пока вы не нажали «Лететь», камера сама медленно плывёт над долиной.
+
+Управление
+Клавиши	Действие
+W / S или ↑ / ↓	нос вниз / вверх (I меняет направление)
+A / D или ← / →	поворот с креном
+Q / E	руль направления
+Shift / Пробел	ускорение / торможение
+T	сменить время суток: утро, день, закат, рассвет
+G	качество графики
+M	звук ветра
+H	показать или скрыть подсказку
+Если лететь слишком низко, самолёт мягко подтягивает нос вверх, поэтому в склон врезаться трудно.
+
+Как это устроено
+Горы: рельеф строится шумом с острыми гребнями. Крупные формы получаются резкими, мелкая детализация сглажена. Есть озёра, ледники и бесконечный мир, который подгружается по мере полёта.
+Оптимизация:
+Рельеф считается порциями в фоновых потоках, поэтому полёт не подвисает.
+Далёкие участки грубее, близкие детальнее.
+Невидимое отсекается, ненужные участки удаляются из памяти.
+Если FPS падает, разрешение само снижается.
+Небо рисуется только там, где его не закрывает земля, а полностью затянутые дымкой пиксели рельефа почти ничего не стоят.
+Вид:
+Рельеф с тенями от гор и склонами, меняющимися по высоте.
+Скалы со слоями породы, снег, луга и леса.
+Вода с отражениями и пеной у берега.
+Облака отбрасывают тени на землю.
+Дымка в долинах и далёкие хребты в голубом тумане.
+Четыре времени суток. При смене экран на секунду темнеет, пока пересчитываются тени.
+Остальное: процедурный звук ветра, который зависит от скорости, и панель с высотой, скоростью и курсом.
+Код лежит в src/game/. Главные файлы:
+
+terrainFn.ts — функция высоты;
+terrain.ts — подгрузка и уровни детализации;
+shaders.ts — шейдеры;
+engine.ts — главный цикл.
+Если всё же тормозит, нажмите G и выберите качество ниже. По умолчанию стоит «Среднее».
+
+Show Less
+
+
+Build a 3D terrain with Three.js: [я пролетаю над очень очень красивыми детализированами горами] at generated by code. The user flies over it with the keyboard. чтобы было оптимизировано
+
+
+
+
+
+
+Чат
+
+
+Чат, сравнение и тестирование новейших моделей.
+
+
+claude-sonnet-5-5-high
+
+
+
+/
+
+
+
+Скачать
+Арена | Сравнительный анализ и оценка лучших моделей ИИ
